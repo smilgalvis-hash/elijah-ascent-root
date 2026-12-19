@@ -20,6 +20,17 @@ to the gate itself. Kerubiel's test is one of **wind and footing**.
   from the right; 9 a vertical hedge climb against downward wind; 10–11 a gauntlet of all three
   enemies; 12 the chamber gate.
 
+## Workflows
+
+### W1 — Play the trial
+
+1. The player chooses Kerubiel on the stage select, or the engineer opens `?stage=kerubiel`.
+2. The Garden Gate begins in room 1 and its stage song plays.
+3. The player crosses the rooms in order: terraces of gusts, wheel platforms over gaps and a hedge climb against the wind, each hazard first met over safe ground.
+4. Dying restarts at the stage start, or at the room-5 checkpoint once passed.
+5. The player touches the chamber gate in room 12.
+6. Kerubiel descends and the battle runs (U6); winning grants Whirlwind (`whirlwind`) and clears the trial.
+
 ## Enemies
 
 | Type | Health | Behaviour |

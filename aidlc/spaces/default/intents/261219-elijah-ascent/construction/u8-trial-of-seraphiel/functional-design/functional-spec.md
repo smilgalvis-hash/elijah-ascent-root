@@ -18,6 +18,17 @@ where coals never go out. Seraphiel's test is one of **timing and nerve**.
   rhythm corridor of alternating jets; 9 a climb up sinking coals; 10–11 enemies with jets; 12 the
   chamber gate.
 
+## Workflows
+
+### W1 — Play the trial
+
+1. The player chooses Seraphiel on the stage select, or the engineer opens `?stage=seraphiel`.
+2. The Burning Altar begins in room 1 and its stage song plays.
+3. The player crosses the rooms in order: flame jets, sinking coal platforms over molten light and swinging censers, each hazard first met over safe ground.
+4. Dying restarts at the stage start, or at the room-5 checkpoint once passed.
+5. The player touches the chamber gate in room 12.
+6. Seraphiel descends and the battle runs (U6); winning grants Living Coal (`living-coal`) and clears the trial.
+
 ## Enemies
 
 | Type | Health | Behaviour |

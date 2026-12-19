@@ -26,7 +26,8 @@ U3's chamber gate leads into an empty room. Weapons and the damage table exist (
    "THE WIND THAT SCATTERS FLAME." Progress records the trial cleared and the power granted (C9).
    Pressing Start, or waiting 6 s, returns to the stage select (U10), or to the title until U10 is
    built.
-7. **Dying** in the chamber restarts at the chamber gate with the angel at full health.
+7. **Dying** in the chamber restarts at the chamber gate with the angel at full health, and W1 replays
+   from step 1: the stage song stops, the introduction runs and the battle song starts again.
 
 ### W2 — Fight a placeholder angel
 

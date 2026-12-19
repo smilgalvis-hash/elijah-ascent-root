@@ -17,3 +17,9 @@ X) Other (please describe after [Answer]: tag below)
 Both: A.
 
 [Answer]: A — Delegated: "any questions you can decide on your own."
+
+## Re-seed (after d9b5aa4)
+
+Merlin's re-read: Q1 closes; the rename opens nothing. One seam, answered by Claude under delegation:
+
+- R1 U1+U10 — strike "never writing storage" from BR10.6; sessionStorage is already per tab. Amends U10.

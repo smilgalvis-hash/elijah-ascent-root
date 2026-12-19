@@ -15,7 +15,7 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
    with simple gravity until U4 replaces it with Elijah.
 3. Walking off a room's right edge scrolls the camera smoothly to the next room. A room that exits
    upward scrolls vertically while the box climbs a ladder.
-4. Touching spikes or falling below the room kills the box. The screen fades, and play restarts at
+4. Touching spikes or falling below a room with no `down` exit kills the box. The screen fades, and play restarts at
    the stage start, or at the checkpoint once it has been passed.
 5. A health bar of 28 segments is drawn at the top-left.
 
@@ -25,8 +25,8 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
   written as rows of characters. `.` is empty, `#` solid, `=` one-way platform (solid from above),
   `H` ladder, `^` spikes and `~` a pit-of-light floor that kills. A stage may define more tile
   characters, and each maps to a tileset frame and to one of these behaviours (`FR6`).
-- **BR3.2** **Room transitions**: a room's `exits` name the next room by side. Crossing an exit
-  scrolls the camera over 60 steps with entities frozen, then resumes. Rooms wider than one screen
+- **BR3.2** **Room transitions**: a room's `exits` name the next room by side, `down` included. Crossing an exit,
+  including falling through a `down` exit instead of dying, scrolls the camera over 60 steps with entities frozen, then resumes. Rooms wider than one screen
   (`widthInScreens`) scroll horizontally, and the camera follows the player with a dead zone of 32
   pixels (`FR6`).
 - **BR3.3** **Collision is per axis**: an entity box moves on x and then y, and is pushed out of
@@ -34,8 +34,9 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
   the platform's top on the previous step (`NFR4`).
 - **BR3.3a** **Riding and pushing**: a platform entity (C6 `solidTop`) is solid from above and carries
   the entity standing on it by its own movement each step. `world.pushPlayer(dx, dy)` and
-  `world.launchPlayer(vy)` move Elijah through the same per-axis collision. Stages may set a C5
-  `backdrop` drawn behind the tiles (`FR6`).
+  `world.launchPlayer(vy)` move the player through the same per-axis collision. A stage may set a C5
+  `backdrop`, a `draw(screen, camera)` function U3 calls before the tiles, so each stage draws its
+  own parallax (`FR6`).
 - **BR3.4** **Death and retry**: spikes, pits and zero health kill. After 90 steps the stage restarts
   at the start or the last checkpoint passed, with health refilled, enemies respawned and progress
   untouched. There are no lives and no game over (`FR5`). The stage scene plays the stage's C5 `song`
@@ -53,7 +54,8 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
 - **BR3.8** **Pure physics**: tile lookup, per-axis collision and room transitions are pure and
   tested with `node --test` (`NFR4`).
 - **BR3.9** **A test stage**: `src/stages/test/` holds a five-room stage exercising every tile
-  behaviour, one moving platform, one push zone, one exit up, one checkpoint and a gate. It stays registered as `test` for later units
+  behaviour, one moving platform, one push zone, one launch pad, a backdrop, one exit up that
+  can be fallen back down, one checkpoint and a gate. It stays registered as `test` for later units
   (`NFR1`).
 
 ## Acceptance criteria
@@ -62,12 +64,13 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
   `NFR4`
 - **AC3.2** A box running into a wall at 7 px per step stops flush against it, without tunnelling ·
   `NFR4`
-- **AC3.3** Crossing a room exit scrolls for 60 steps and resumes in the next room · `FR6`
+- **AC3.3** Crossing a room exit, or falling back down the exit up, scrolls for 60 steps and resumes
+  in the next room · `FR6`
 - **AC3.4** Dying after the checkpoint restarts there with full health · `FR5`
-- **AC3.5** A screenshot of `?stage=test` shows tiles, the box and the health bar at 256×224 ·
+- **AC3.5** A screenshot of `?stage=test` shows the backdrop, tiles, the box and the health bar at 256×224 ·
   `NFR1`
 - **AC3.6** `node --test` passes · `NFR4`
-- **AC3.7** On the test stage, Elijah standing on the moving platform is carried with it, and the push
-  zone moves him without passing through a wall · `FR6`
+- **AC3.7** On the test stage, the player box standing on the moving platform is carried with it, and
+  the push zone and launch pad move it without passing through a wall · `FR6`
 - **AC3.8** The test stage's song plays on entry and again after a retry, and `death` plays on death
   · `FR13`

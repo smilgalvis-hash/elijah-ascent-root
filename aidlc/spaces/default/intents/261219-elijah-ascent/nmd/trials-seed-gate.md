@@ -3,6 +3,21 @@
 Readings: orchestrator, Merlin. TypeSafe: every question banded `oracle`. Answers decided by Claude under
 delegation. Merlin's FR13 stage-song finding is answered at the hero gate, Question 1.
 
+## Readings that differ
+
+## Question 4
+U7, U8, U9 state no workflow, so the ticket's How It Should Work has no source. Raised by the orchestrator at re-seed; not read by Merlin.
+
+A) Add a W1 "Play the trial" to each, composed from its own rooms and rules. Amends U7, U8, U9.
+
+B) Compose the ticket from the rooms list without amending.
+
+X) Other (please describe after [Answer]: tag below)
+
+Orchestrator: A. Merlin: no reading.
+
+[Answer]: A — Delegated: "any questions you can decide on your own."
+
 ## Readings that agree
 
 ## Question 1
@@ -45,3 +60,10 @@ X) Other (please describe after [Answer]: tag below)
 Both: A (`kiss`).
 
 [Answer]: A — Delegated: "any questions you can decide on your own."
+
+## Re-seed (after d9b5aa4)
+
+Merlin's re-read: Q1–Q3 close. Two seams, answered by Claude under delegation:
+
+- R1 U3+U7 — backdrop is `draw(screen, camera)`, shown on the test stage: A. Amends U3, C5.
+- R2 U3+U9 — a `down` exit scrolls instead of killing: A, so U9's long climbs stay fair. Amends U3 BR3.2, W1, AC3.3.

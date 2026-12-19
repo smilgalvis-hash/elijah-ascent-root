@@ -20,6 +20,17 @@ trumpet. His test is one of **ascent and resolve**, and the stage climbs more th
   sky; 9–10 a vertical climb with bells on both sides; 11 the summit stairs with enemies; 12 the
   chamber gate under the stars.
 
+## Workflows
+
+### W1 — Play the trial
+
+1. The player chooses Gabriel on the stage select, or the engineer opens `?stage=gabriel`.
+2. The Herald's Tower begins in room 1 and its stage song plays.
+3. The player crosses the rooms in order: bells, ladders and drifting clouds, trumpet springs and the open sky, each hazard first met over safe ground.
+4. Dying restarts at the stage start, or at the room-5 checkpoint once passed.
+5. The player touches the chamber gate in room 12.
+6. Gabriel descends and the battle runs (U6); winning grants Trumpet Call (`trumpet-call`) and clears the trial.
+
 ## Enemies
 
 | Type | Health | Behaviour |

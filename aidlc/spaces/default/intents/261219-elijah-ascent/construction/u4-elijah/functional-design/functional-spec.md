@@ -77,3 +77,5 @@ reversed, after an angel is defeated.
   `NFR5`
 - **AC4.6** Losing all health plays the burst and restarts at the checkpoint · `FR5`
 - **AC4.7** `node --test` passes · `FR3`
+- **AC4.8** On `?stage=test`, Elijah lands on, rides and jumps from the moving platform, and the push
+  zone and launch pad move him without passing through a wall · `FR6`

@@ -9,3 +9,4 @@ Lands trials gate Q1–Q3.
 - U9: bells first met over solid floor; `trumpet-seared` is a reaction pattern; AC9.3 follows.
 - U3 BR3.3a, AC3.7, BR3.9, plan step 4: rideable platforms, push and launch, optional backdrop.
 - C5 gains optional `backdrop`; C6 gains `solidTop`, `world.pushPlayer`, `world.launchPlayer`.
+- Re-seed (Q4): U7, U8, U9 each gain W1 "Play the trial", composed from the spec's own rooms and rules.

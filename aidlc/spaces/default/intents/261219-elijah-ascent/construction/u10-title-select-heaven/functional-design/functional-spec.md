@@ -62,7 +62,7 @@ placeholder title (U1). Nothing ties the game together.
   transparency (`NFR1`).
 - **BR10.5** **Back out**: Escape on the stage select returns to the title (`FR2`).
 - **BR10.6** **Seeded progress**: `?cleared=<id,id>` clears those trials and grants their powers
-  through C9 for the session only, never writing storage, so AC10.3 and AC10.5 can be captured
+  through C9 for that tab's session, so AC10.3 and AC10.5 can be captured
   from a URL (`FR2`, `FR12`).
 
 ## Acceptance criteria

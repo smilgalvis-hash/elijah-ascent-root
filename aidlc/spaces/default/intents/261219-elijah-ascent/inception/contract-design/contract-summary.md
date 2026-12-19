@@ -72,7 +72,7 @@ song that was playing), `audio.playEffect(effectName)` and `audio.toggleMute()`.
 ```js
 export const gardenGate = {
   id: "kerubiel", title: "The Garden Gate", angelId: "kerubiel",
-  tileset, palette, song, backdrop,         // C3 tileset, C4 song; backdrop optional
+  tileset, palette, song, backdrop,         // C3 tileset, C4 song; optional backdrop: draw(screen, camera)
   rooms: [ { tiles: ["....", …], exits: { right: 1 } }, … ],  // 16×14-tile screens; see U3
   spawns: [ { room: 0, x: 4, y: 10, type: "wheeling" }, … ],
   checkpoint: { room: 4, x: 2, y: 10 },

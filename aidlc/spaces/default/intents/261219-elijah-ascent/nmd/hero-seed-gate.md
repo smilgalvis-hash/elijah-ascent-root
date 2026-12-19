@@ -73,3 +73,10 @@ X) Other (please describe after [Answer]: tag below)
 Both: A, on U3.
 
 [Answer]: A — Delegated: "any questions you can decide on your own."
+
+## Re-seed (after d9b5aa4)
+
+Merlin's re-read: Q1–Q5 close. Two seams the amendment opened, answered by Claude under delegation:
+
+- R1 U3+U4 — platforms, push and launch on Elijah: A. AC3.7 checks the box; the test stage gains a launch pad; U4 AC4.8.
+- R2 U3+U6 — chamber retry replays W1 from step 1: A. Amends U6 W1.7.
