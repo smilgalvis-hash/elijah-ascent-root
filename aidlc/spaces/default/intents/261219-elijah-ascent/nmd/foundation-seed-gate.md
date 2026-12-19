@@ -62,3 +62,7 @@ X) Other (please describe after [Answer]: tag below)
 Orchestrator: A. Oracle: A — a vision document here is ceremony.
 
 [Answer]: A — "Answer all questions as you and merlin recommend."
+
+## Re-seed (commit 4dc2589)
+
+Q1–Q4 closed by the amendment; Merlin re-read it and missed nothing. No open question.

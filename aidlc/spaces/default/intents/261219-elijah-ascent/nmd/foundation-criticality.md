@@ -10,4 +10,4 @@
 
 `critical`: 1 of 2 · Pareto `ceil(units / 5)` = 1.
 
-**[Answer]:** ok — "criticality ok."
+**[Answer]:** ok — "criticality ok." (carried: the re-derived table is unchanged)
