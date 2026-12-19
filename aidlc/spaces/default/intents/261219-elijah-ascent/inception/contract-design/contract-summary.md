@@ -72,7 +72,7 @@ song that was playing), `audio.playEffect(effectName)` and `audio.toggleMute()`.
 ```js
 export const gardenGate = {
   id: "kerubiel", title: "The Garden Gate", angelId: "kerubiel",
-  tileset, palette, song,                   // C3 tileset, C4 song
+  tileset, palette, song, backdrop,         // C3 tileset, C4 song; backdrop optional
   rooms: [ { tiles: ["....", …], exits: { right: 1 } }, … ],  // 16×14-tile screens; see U3
   spawns: [ { room: 0, x: 4, y: 10, type: "wheeling" }, … ],
   checkpoint: { room: 4, x: 2, y: 10 },
@@ -88,8 +88,9 @@ one entry to.
 
 Every enemy, projectile and pickup is an entity with `x`, `y`, `width`, `height`, `update(world)`,
 `draw(screen, camera)`, `isAlive` and an optional `takeHit(weaponId, damage)`, which returns whether
-the hit was absorbed. `world.player`, `world.spawn(entity)` and `world.isSolidAt(x, y)` are
-available to entities.
+the hit was absorbed. `world.player`, `world.spawn(entity)`, `world.isSolidAt(x, y)`,
+`world.pushPlayer(dx, dy)` and `world.launchPlayer(vy)` are available to entities. An entity with
+`solidTop: true` is a platform: solid from above, carrying whatever stands on it.
 
 ## C7 — Weapons and damage (owner: U5)
 

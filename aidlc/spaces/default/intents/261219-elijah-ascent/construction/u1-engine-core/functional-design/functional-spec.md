@@ -13,7 +13,7 @@ The repository is empty.
 1. The player opens `index.html` from a static server.
 2. A black page shows a centred canvas at the largest integer multiple of 256×224 that fits the
    window, with crisp, unblurred pixels. It rescales when the window is resized.
-3. The `title` scene starts, which until U10 exists is a placeholder that draws "ELIJAH: THE ASCENT"
+3. The `title` scene starts, which until U10 exists is a placeholder that draws "ELIJAH'S ASCENT"
    in the pixel font and an 8×8 test sprite that moves with the arrow keys.
 
 ### W2 — Boot into a scene

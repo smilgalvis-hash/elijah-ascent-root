@@ -14,7 +14,7 @@ trumpet. His test is one of **ascent and resolve**, and the stage climbs more th
 - **Hazards**: **cloud platforms** that drift on fixed paths. **Bell rings**: great bells sound on a
   cycle and send a visible ripple that pushes Elijah 2 pixels outward. **Trumpet springs**:
   horn-shaped pads that launch him into a high jump. Falling past the bottom of a vertical room drops
-  him to the previous room, and the first rooms are built over a pit of light.
+  him to the previous room. Bells are first met over solid floor; the pit of light begins after.
 - **Rooms** (about 12): 1–2 the tower's foot, introducing bells; 3–4 a vertical climb on ladders and
   clouds; 5 the checkpoint in a belfry; 6–7 trumpet springs up a shaft; 8 cloud paths across the open
   sky; 9–10 a vertical climb with bells on both sides; 11 the summit stairs with enemies; 12 the
@@ -45,8 +45,8 @@ trumpet. His test is one of **ascent and resolve**, and the stage climbs more th
     never more than two alive.
   - He walks between patterns, always facing Elijah.
 - **Weakness reaction** (`trumpet-seared`, 180 steps): the living coal sears the trumpet's mouth.
-  It smokes, he cannot use `herald-call` for the duration and shakes his hand, stung. The other
-  patterns still run.
+  It is a reaction pattern like the others': the trumpet smokes and he shakes his stung hand,
+  attacking with nothing for the duration.
 
 ## Music
 
@@ -68,11 +68,12 @@ It has a 16-bar loop that modulates up a step for its last 4 bars.
 
 ## Acceptance criteria
 
-- **AC9.1** `?stage=gabriel` plays from the first room to Gabriel without an impassable or unfair
-  section, as recorded in a playthrough note with screenshots of rooms 1, 3, 5, 8 and 12 · `FR6`
+- **AC9.1** `?stage=gabriel` plays from the first room to Gabriel with every room passable by the
+  written room-by-room route in the playthrough note and every hazard first met over safe ground
+  (fairness judged at human review), as recorded in that note with screenshots of rooms 1, 3, 5, 8 and 12 · `FR6`
 - **AC9.2** Defeating Gabriel grants `trumpet-call` and marks the trial cleared · `FR7`
 - **AC9.3** With `powers=all`, Living Coal deals 4 and triggers `trumpet-seared`, during which
-  `herald-call` is never chosen, and Trumpet Call deals 0 with a ping · `FR10`
+  he attacks with nothing, and Trumpet Call deals 0 with a ping · `FR10`
 - **AC9.4** The stage song plays in the stage and loops cleanly · `FR13`
 - **AC9.5** Screenshots of Gabriel's introduction banner and of each of his patterns · `FR7`,
   `NFR1`

@@ -11,8 +11,8 @@ placeholder title (U1). Nothing ties the game together.
 
 ### W1 — Title
 
-1. The game opens on the title: a night sky with slowly falling motes of light. "ELIJAH" in large
-   gold pixel letters, "THE ASCENT" beneath, and Elijah standing on a hill, his mantle stirring.
+1. The game opens on the title: a night sky with slowly falling motes of light. "ELIJAH'S" in large
+   gold pixel letters, "ASCENT" beneath, and Elijah standing on a hill, his mantle stirring.
 2. "PRESS START" blinks. Until the first key press the screen is silent, with a small "PRESS ANY KEY
    FOR SOUND" note under it. After it, the title song `a-prophet-waits` plays (`NFR7`).
 3. Start fades to the stage select.
@@ -42,7 +42,7 @@ placeholder title (U1). Nothing ties the game together.
    2. He rises with them through the clouds, passing glimpses of the three trials, while the three
       angels watch from their places and bow.
    3. The Gates of Pearl open in a wash of white light, and Elijah passes through.
-   4. Credits scroll over a starfield: the game's title, "ELIJAH", the three angels with their
+   4. Credits scroll over a starfield: the game's title, "ELIJAH'S ASCENT", the three angels with their
       titles, "MUSIC: ORIGINAL CHIPTUNE", "BUILT WITH NORMANDY", and "THE END".
 3. After the credits, Start returns to the title. Progress is kept for the session.
 
@@ -61,6 +61,9 @@ placeholder title (U1). Nothing ties the game together.
   (U7–U9), and Elijah's is a 48×48 bust in his (U4). All new sprites keep within 15 colours plus
   transparency (`NFR1`).
 - **BR10.5** **Back out**: Escape on the stage select returns to the title (`FR2`).
+- **BR10.6** **Seeded progress**: `?cleared=<id,id>` clears those trials and grants their powers
+  through C9 for the session only, never writing storage, so AC10.3 and AC10.5 can be captured
+  from a URL (`FR2`, `FR12`).
 
 ## Acceptance criteria
 
@@ -68,7 +71,7 @@ placeholder title (U1). Nothing ties the game together.
   `NFR7`
 - **AC10.2** With no trial cleared, the cursor visits only the three angels and the gates are shut ·
   `FR2`, `FR12`
-- **AC10.3** With progress seeded to two cleared trials, those portraits show their seals and
+- **AC10.3** With `?cleared=kerubiel,seraphiel`, those portraits show their seals and
   Elijah's portrait shows two power icons · `FR2`
 - **AC10.4** With all three cleared, the gates open, and choosing them plays the ending through the
   credits back to the title · `FR12`

@@ -1,6 +1,6 @@
 # Requirements — `261219-elijah-ascent`
 
-**Elijah: The Ascent** is a browser action-platformer in a 16-bit style. Elijah, a short, cheerful
+**Elijah's Ascent** is a browser action-platformer in a 16-bit style. Elijah, a short, cheerful
 young prophet who fires bolts of light from his hands, must pass three trials before heaven's gates
 open to him. An angel designed each trial and waits at its end. Elijah wins the angel's power when he
 beats it. The angels are Kerubiel the Cherub, Seraphiel the Seraph and Gabriel the Archangel, and

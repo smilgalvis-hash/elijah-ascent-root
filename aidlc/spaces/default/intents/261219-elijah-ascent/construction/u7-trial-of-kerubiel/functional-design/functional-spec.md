@@ -65,8 +65,9 @@ has a 16-bar loop with a lifting B section.
 
 ## Acceptance criteria
 
-- **AC7.1** `?stage=kerubiel` plays from the first room to Kerubiel without an impassable or unfair
-  section, as recorded in a playthrough note with screenshots of rooms 1, 5, 7, 9 and 12 · `FR6`
+- **AC7.1** `?stage=kerubiel` plays from the first room to Kerubiel with every room passable by the
+  written room-by-room route in the playthrough note and every hazard first met over safe ground
+  (fairness judged at human review), as recorded in that note with screenshots of rooms 1, 5, 7, 9 and 12 · `FR6`
 - **AC7.2** Defeating Kerubiel grants `whirlwind` and marks the trial cleared · `FR7`
 - **AC7.3** With `?stage=kerubiel&powers=all`, Trumpet Call deals 4 and triggers `grounded`, and
   Whirlwind deals 0 with a ping · `FR10`

@@ -1,6 +1,6 @@
 # Functional Specification — U5 Powers, weakness cycle and weapon menu
 
-`elijah-ascent`. `FR8`, `FR9`, `FR10`, `FR11`, `NFR4`. Owns contract C7.
+`elijah-ascent`. `FR8`, `FR9`, `FR10`, `FR11`, `FR14`, `NFR4`. Owns contract C7.
 
 ## How it works now
 
@@ -38,8 +38,9 @@ hit sets `reaction: true` in the hit result, and U6 plays the angel's reaction.
 1. With powers owned, Q/E cycles through owned weapons in table order, playing
    `weapon-switch`. Elijah's tunic and mantle recolour, and the HUD shows the energy bar.
 2. Enter pauses. A menu panel lists owned weapons with their icon, name and energy bar, and the
-   current one is marked. Up and down choose, Enter equips and resumes, Escape resumes unchanged.
-3. Firing with too little energy plays a dull click and fires nothing.
+   current one is marked. Up and down choose, playing `select`, Enter equips and resumes, Escape resumes unchanged.
+3. Firing a power plays its own effect (`whirlwind`, `living-coal`, `trumpet-call`) (`FR14`). Firing with
+   too little energy fires nothing.
 
 ### W2 — Try every power without playing the trials
 
@@ -56,8 +57,7 @@ hit sets `reaction: true` in the hit result, and U6 plays the angel's reaction.
   (`FR8`).
 - **BR5.3** **Energy is counted, not guessed**: energy never goes below 0 or above 28, a shot that
   costs more than is left does not fire, and the HUD bar shows the exact segments (`FR9`).
-- **BR5.4** **Pause freezes everything**: no entity updates and no timers run while paused, and the
-  music is ducked to 40% (`FR11`).
+- **BR5.4** **Pause freezes everything**: no entity updates and no timers run while paused (`FR11`).
 - **BR5.5** **Pure**: the damage table, energy accounting and weapon cycling are tested with
   `node --test` (`NFR4`).
 

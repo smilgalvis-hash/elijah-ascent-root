@@ -64,8 +64,9 @@ half-time bridge.
 
 ## Acceptance criteria
 
-- **AC8.1** `?stage=seraphiel` plays from the first room to Seraphiel without an impassable or
-  unfair section, as recorded in a playthrough note with screenshots of rooms 1, 4, 5, 8 and 12 ·
+- **AC8.1** `?stage=seraphiel` plays from the first room to Seraphiel with every room passable by
+  the written room-by-room route in the playthrough note and every hazard first met over safe ground
+  (fairness judged at human review), as recorded in that note with screenshots of rooms 1, 4, 5, 8 and 12 ·
   `FR6`
 - **AC8.2** Defeating Seraphiel grants `living-coal` and marks the trial cleared · `FR7`
 - **AC8.3** With `powers=all`, Whirlwind deals 4 and triggers `wings-folded`, and Living Coal deals 0

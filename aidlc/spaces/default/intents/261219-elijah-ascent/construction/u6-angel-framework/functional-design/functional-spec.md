@@ -10,13 +10,13 @@ U3's chamber gate leads into an empty room. Weapons and the damage table exist (
 
 ### W1 — Fight an angel
 
-1. Elijah passes the chamber gate. The music fades out over 1 s.
+1. Elijah passes the chamber gate. The stage song stops.
 2. **Introduction**: light gathers at the chamber's centre, the angel descends into it and strikes a
    pose. Its name and title type out in a banner ("KERUBIEL — CHERUB OF THE GARDEN GATE"). Its health
-   bar fills segment by segment with a rising tick. The battle song starts. Elijah cannot move during
+   bar fills segment by segment. The battle song starts. Elijah cannot move during
    the introduction (about 3 s).
 3. **Battle**: the angel's health bar (28) stands beside Elijah's. The angel runs its patterns,
-   flashes white for 4 steps when hit, and is invulnerable for 30 steps after any hit.
+   flashes white for 4 steps and plays `hit-angel` when hit, and is invulnerable for 30 steps after any hit.
 4. **Weakness**: a weakness hit (C7 `reaction`) plays the angel's `weaknessReaction` pattern for its
    duration.
 5. **Defeat**: at 0 health the angel freezes, flashes, and its light bursts outward in rings while
@@ -42,7 +42,7 @@ U3's chamber gate leads into an empty room. Weapons and the damage table exist (
   steps of a distinct wind-up pose or flash (`FR7`).
 - **BR6.3** **Fairness**: an angel's contact damage is 4 and its projectiles' damage is 2–4, so
   Elijah survives at least 7 hits (`FR7`).
-- **BR6.4** **Immunity shows**: a hit dealing 0 plays a deflect sound and a small "ping" spark
+- **BR6.4** **Immunity shows**: a hit dealing 0 shows a small "ping" spark
   (`FR10`).
 - **BR6.5** **Defeat is recorded once**: clearing a trial already cleared grants nothing new and
   shows the same power screen (`FR8`).

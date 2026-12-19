@@ -1,6 +1,6 @@
 # Functional Specification — U3 World framework
 
-`elijah-ascent`. `FR5`, `FR6`, `NFR1`, `NFR4`. Owns contracts C5 and C6.
+`elijah-ascent`. `FR5`, `FR6`, `FR13`, `FR14`, `NFR1`, `NFR4`. Owns contracts C5 and C6.
 
 ## How it works now
 
@@ -32,11 +32,16 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
 - **BR3.3** **Collision is per axis**: an entity box moves on x and then y, and is pushed out of
   solid tiles on each. One-way platforms stop downward movement only when the box's bottom was above
   the platform's top on the previous step (`NFR4`).
+- **BR3.3a** **Riding and pushing**: a platform entity (C6 `solidTop`) is solid from above and carries
+  the entity standing on it by its own movement each step. `world.pushPlayer(dx, dy)` and
+  `world.launchPlayer(vy)` move Elijah through the same per-axis collision. Stages may set a C5
+  `backdrop` drawn behind the tiles (`FR6`).
 - **BR3.4** **Death and retry**: spikes, pits and zero health kill. After 90 steps the stage restarts
   at the start or the last checkpoint passed, with health refilled, enemies respawned and progress
-  untouched. There are no lives and no game over (`FR5`).
+  untouched. There are no lives and no game over (`FR5`). The stage scene plays the stage's C5 `song`
+  on entry and after each retry, and the `death` jingle when Elijah dies (`FR13`).
 - **BR3.5** **Enemies are entities** (C6): the base class handles gravity, tile collision,
-  contact damage to the player, flashing for 6 steps when hit, an explosion of 4 sparks on death and
+  contact damage to the player, flashing for 6 steps and playing `hit-enemy` when hit (`FR14`), an explosion of 4 sparks on death and
   a 1-in-8 drop of a small health orb (2 segments) or a small energy orb (2 units). Spawns appear
   when their room is entered and do not respawn until the room is re-entered (`FR6`).
 - **BR3.6** **The chamber gate**: a stage's last room before the angel has a gate tile. Touching it
@@ -48,7 +53,7 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
 - **BR3.8** **Pure physics**: tile lookup, per-axis collision and room transitions are pure and
   tested with `node --test` (`NFR4`).
 - **BR3.9** **A test stage**: `src/stages/test/` holds a five-room stage exercising every tile
-  behaviour, one exit up, one checkpoint and a gate. It stays registered as `test` for later units
+  behaviour, one moving platform, one push zone, one exit up, one checkpoint and a gate. It stays registered as `test` for later units
   (`NFR1`).
 
 ## Acceptance criteria
@@ -62,3 +67,7 @@ U1 gives scenes, input and sprite rendering. There is no world to stand in.
 - **AC3.5** A screenshot of `?stage=test` shows tiles, the box and the health bar at 256×224 ·
   `NFR1`
 - **AC3.6** `node --test` passes · `NFR4`
+- **AC3.7** On the test stage, Elijah standing on the moving platform is carried with it, and the push
+  zone moves him without passing through a wall · `FR6`
+- **AC3.8** The test stage's song plays on entry and again after a retry, and `death` plays on death
+  · `FR13`

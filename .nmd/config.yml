@@ -1,4 +1,4 @@
-# The Elijah: The Ascent root — what every engineer on this project shares (core/config.md).
+# The Elijah's Ascent root — what every engineer on this project shares (core/config.md).
 # No crew is named, so Normandy casts Camelot, its default crew.
 
 # `gitlab` when this root lives on GitLab, `github` when it lives on GitHub.
@@ -7,7 +7,7 @@ tracker: github
 product:
   posture: convenience
   description: >
-    Elijah: The Ascent, a small browser action-platformer in a 16-bit style, built to test-drive
+    Elijah's Ascent, a small browser action-platformer in a 16-bit style, built to test-drive
     Normandy. Elijah clears three angelic trials in any order, takes each angel's power and enters
     heaven. Nobody depends on it; a broken build costs a replay, never data or money.
 
