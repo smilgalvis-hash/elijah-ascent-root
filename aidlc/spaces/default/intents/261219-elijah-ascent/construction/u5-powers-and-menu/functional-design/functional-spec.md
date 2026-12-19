@@ -35,7 +35,7 @@ hit sets `reaction: true` in the hit result, and U6 plays the angel's reaction.
 
 ### W1 — Switch power
 
-1. With powers owned, A/S (Q/E) cycles through owned weapons in table order, playing
+1. With powers owned, Q/E cycles through owned weapons in table order, playing
    `weapon-switch`. Elijah's tunic and mantle recolour, and the HUD shows the energy bar.
 2. Enter pauses. A menu panel lists owned weapons with their icon, name and energy bar, and the
    current one is marked. Up and down choose, Enter equips and resumes, Escape resumes unchanged.

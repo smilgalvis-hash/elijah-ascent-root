@@ -33,7 +33,8 @@ The game is silent. U1 provides the loop, input and scenes.
   look-ahead window, never with `setTimeout` per note, and loop from `loopFromBar` without a gap
   (`FR13`).
 - **BR2.4** **Jingles interrupt and return**: `playJingle` pauses the song, plays the jingle once and
-  resumes the song from where it paused (`FR13`).
+  resumes the song from where it paused. The pause position is computed in the pure schedule
+  module, not in the WebAudio code (`FR13`).
 - **BR2.5** **Effects are synthesised**: each C4 effect is a short parameterised sweep or noise
   burst, and effects never cut the music off (`FR14`).
 - **BR2.6** **Autoplay respected**: no AudioContext is resumed before the first user gesture
@@ -47,8 +48,11 @@ The game is silent. U1 provides the loop, input and scenes.
 
 - **AC2.1** `parseNotes("C4:8 r:4 G#3:4.")` returns three events with correct durations at 120 bpm ·
   `NFR4`
-- **AC2.2** A 4-bar test song loops seamlessly in the jukebox · `FR13`
-- **AC2.3** A jingle played over the test song resumes the song at the point it paused · `FR13`
-- **AC2.4** Every C4 effect name plays a distinct sound in the jukebox · `FR14`
+- **AC2.2** The schedule of a 4-bar test song starts each loop exactly one loop length after the
+  previous one, with no gap and no overlap · `FR13`
+- **AC2.3** The schedule resumes a song interrupted by a jingle at exactly the position it paused ·
+  `FR13`
+- **AC2.4** Every C4 effect name plays in the jukebox; that they sound distinct is judged by ear at
+  human review · `FR14`
 - **AC2.5** Nothing plays before the first key press, and M toggles mute · `NFR7`
 - **AC2.6** `node --test` passes · `NFR2`, `NFR4`

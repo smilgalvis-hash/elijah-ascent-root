@@ -74,7 +74,8 @@ whirlwind.**
   existing game. Elijah is recognisably his own hero: a crimson mantle, white-and-gold tunic and
   glowing hands, never a helmet or an arm cannon.
 - **NFR6** **Controls**: the keyboard is required. Arrows or WASD move, Z or J jumps, X or K fires,
-  A/S or Q/E cycle weapons, Enter starts or pauses and Escape backs out. A standard gamepad is
-  optional.
+  Q/E cycle weapons in both layouts, Enter starts or pauses and Escape backs out. A gamepad is
+  out of scope for this release: the keyboard covers every action, and C2's action layer lets one
+  be added later without changing any unit.
 - **NFR7** **Audio respects the browser**: no sound plays before the player's first key press or
   click, and a mute toggle (M) is always available.

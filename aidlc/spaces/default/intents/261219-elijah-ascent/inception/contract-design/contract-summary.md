@@ -22,8 +22,7 @@ reads `?scene=<id>` (default `title`) and `?stage=<stageId>`, which changes to `
 
 `input.held(action)`, `input.pressed(action)` (true only on the step it went down) and
 `input.released(action)`. The actions are `left`, `right`, `up`, `down`, `jump`, `fire`,
-`previous-weapon`, `next-weapon`, `start`, `back` and `mute`. Keys and buttons are mapped per
-`NFR6`.
+`previous-weapon`, `next-weapon`, `start`, `back` and `mute`. Keys are mapped per `NFR6`.
 
 ## C3 — Screen and sprites (owner: U1)
 

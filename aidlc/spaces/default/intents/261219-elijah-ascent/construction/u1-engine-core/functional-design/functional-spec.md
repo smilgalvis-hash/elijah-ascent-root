@@ -34,8 +34,7 @@ The repository is empty.
   length differs from `frameWidth`, or a pixel character outside the palette, throws when the sheet
   is first validated, naming the sheet, frame and row (`NFR1`).
 - **BR1.4** **Input is edge-aware**: `pressed` and `released` are true for exactly one step. The
-  bindings are those of `NFR6`, and the standard gamepad layout is read when one is connected
-  (`NFR6`).
+  bindings are those of `NFR6`: keyboard only, with no gamepad read (`NFR6`).
 - **BR1.5** **Progress survives a reload in the same tab** through `sessionStorage`, and a corrupt
   stored value falls back to a fresh progress (C9).
 - **BR1.6** **Pure where it can be**: the timestep accumulator, input edge detection, sheet
