@@ -1,0 +1,34 @@
+name: Board sync
+
+# Keeps the "Elijah's Ascent" project board's Status in step with Normandy's aidlc:: labels.
+# Label changes reach the board within seconds; board moves reach the labels on the next
+# scheduled run, because GitHub sends no Actions event for a user-owned project.
+
+on:
+  issues:
+    types: [opened, labeled, unlabeled]
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: board-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync labels and board
+        env:
+          GH_TOKEN: ${{ secrets.BOARD_SYNC_TOKEN }}
+          REPO: ${{ github.repository }}
+          PROJECT_OWNER: smilgalvis-hash
+          PROJECT_NUMBER: "1"
+          ISSUE: ${{ github.event_name == 'issues' && github.event.issue.number || '' }}
+          BOARD_MOVES: ${{ vars.BOARD_MOVES }}
+        run: python3 .github/scripts/board_sync.py
