@@ -31,3 +31,8 @@
 - #8 U8: ready-for-construction → in-progress (Sir Lancelot, concurrently); → agentic-review (!8); both reviewers found the branch conflicting after !7 merged → panel aborted as conflicted → changes-requested, no round spent.
 - #9 U9: ready-for-construction → in-progress (Sir Gawain, concurrently); → agentic-review (!9); conflicting after !7 merged → panel aborted as conflicted → changes-requested, no round spent.
 - End 2026-12-20T10:38:39Z.
+
+## Run 20261220T103842Z-8e463bde — all-streams
+- #8 U8: minorconflict classify → code conflict (two registries), so a builder rebase; changes-requested → in-progress (Sir Lancelot, rework round 2 — the plan's round 1 was refused by build start); → agentic-review; panel round 1 → changes-requested (row 12): F1 blocking, F3 advisory applied, F2 dropped as F1's duplicate. Pre-screen unreachable.
+- #9 U9: conflicted rework planned; held back by the orchestrator so it rebases once, after U8 merges into the same two registries.
+- End 2026-12-20T10:51:44Z.
