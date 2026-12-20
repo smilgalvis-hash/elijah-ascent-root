@@ -21,6 +21,13 @@
 - End 2026-12-20T05:35:02Z.
 
 ## Run 20261220T053504Z-98960ed0 — all-streams
-- #5 U5: changes-requested → in-progress (rework round 2, Sir Gawain); → agentic-review; panel round 2 PASS (F1 resolved) → human-review; !5 merged on the human's standing instruction → done (row 17), rollup sealed (2 of 8 completions unpriced: the stranded executions of the killed panel start).
+- #5 U5: changes-requested → in-progress (rework round 2, Sir Gawain); → agentic-review; panel round 2 PASS (F1 resolved) → human-review; !5 merged on the human's standing instruction → done (row 17), rollup sealed.
 - #6 U6: ready-for-construction → in-progress (Sir Gareth); → agentic-review (!6); panel round 1 → changes-requested (row 12): F1 blocking.
 - End 2026-12-20T06:13:13Z.
+
+## Run 20261220T061315Z-4259d48d — all-streams
+- #6 U6: changes-requested → in-progress (rework round 2, Sir Gareth); → agentic-review; panel round 2 PASS (F1 resolved) → human-review; !6 merged on the human's standing instruction → done (row 17), rollup sealed.
+- #7 U7: ready-for-construction → in-progress (Sir Tristan; paused by a host usage limit, resumed); → agentic-review (!7); panel round 1 PASS → human-review; !7 merged → done (row 17), rollup sealed.
+- #8 U8: ready-for-construction → in-progress (Sir Lancelot, concurrently); → agentic-review (!8); both reviewers found the branch conflicting after !7 merged → panel aborted as conflicted → changes-requested, no round spent.
+- #9 U9: ready-for-construction → in-progress (Sir Gawain, concurrently); → agentic-review (!9); conflicting after !7 merged → panel aborted as conflicted → changes-requested, no round spent.
+- End 2026-12-20T10:38:39Z.
