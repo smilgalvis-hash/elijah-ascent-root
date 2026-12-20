@@ -36,3 +36,8 @@
 - #8 U8: minorconflict classify → code conflict (two registries), so a builder rebase; changes-requested → in-progress (Sir Lancelot, rework round 2 — the plan's round 1 was refused by build start); → agentic-review; panel round 1 → changes-requested (row 12): F1 blocking, F3 advisory applied, F2 dropped as F1's duplicate. Pre-screen unreachable.
 - #9 U9: conflicted rework planned; held back by the orchestrator so it rebases once, after U8 merges into the same two registries.
 - End 2026-12-20T10:51:44Z.
+
+## Run 20261220T105146Z-186c1166 — all-streams
+- #8 U8: changes-requested → in-progress (rework round 2, Sir Lancelot); → agentic-review; panel round 2 PASS (F1, F3 resolved) → human-review; !8 merged on the human's standing instruction → done (row 17), rollup sealed.
+- #9 U9: minorconflict classify → code conflict; changes-requested → in-progress (Sir Gawain, rebase rework, launched as round 2 — the plan's round 1 is refused by build start); → agentic-review (!9, rebased onto !7 and !8); panel round 1 → changes-requested (row 12): F1 blocking.
+- End 2026-12-20T11:13:58Z.

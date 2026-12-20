@@ -1,8 +1,8 @@
 YOU: nothing
-board read 2026-12-20T10:51:34Z · smilgalvis-hash/elijah-ascent-root
+board read 2026-12-20T11:13:48Z · smilgalvis-hash/elijah-ascent-root
 
 ascent
-  U10  #10   ready-for-construction agent no MR                  blocked by trials/U8 #8 changes-requested; trials/U9 #9 changes-requested
+  U10  #10   ready-for-construction agent no MR                  blocked by trials/U9 #9 changes-requested
 
 foundation
   U1   #1    done                  agent !1 merged              
@@ -15,8 +15,8 @@ hero
   U6   #6    done                  agent !6 merged              
 
 trials
-  U8   #8    changes-requested     agent !8 opened              
-  U9   #9    changes-requested     agent !9 opened CONFLICTED   
+  U9   #9    changes-requested     agent !9 opened              
   U7   #7    done                  agent !7 merged              
+  U8   #8    done                  agent !8 merged              
 
 human-owned: none
