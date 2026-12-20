@@ -14,3 +14,8 @@
 - #3 U3: changes-requested → in-progress (rework round 2, Sir Tristan); → agentic-review; panel round 2 PASS (four reviewers, F1 and F2 resolved) → human-review; !3 merged on the human's standing instruction → done (row 17), rollup sealed.
 - #4 U4: ready-for-construction → in-progress (Sir Lancelot); → agentic-review (!4); panel round 1 → changes-requested (row 12): F1 blocking (fire during knockback); F2 dropped as its duplicate.
 - End 2026-12-20T02:06:41Z.
+
+## Run 20261220T020652Z-11e75632 — all-streams
+- #4 U4: changes-requested → in-progress (rework round 2, Sir Lancelot); → agentic-review; panel round 2 PASS (F1 resolved) → human-review; !4 merged on the human's standing instruction → done (row 17), rollup sealed.
+- #5 U5: ready-for-construction → in-progress (Sir Gawain; paused by a host usage limit, resumed); → agentic-review (!5); a host-killed panel start was retried after its stale note lock; panel round 1 → changes-requested (row 13): F1 advisory applied.
+- End 2026-12-20T05:35:02Z.
