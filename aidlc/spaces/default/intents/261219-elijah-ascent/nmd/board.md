@@ -1,8 +1,8 @@
-YOU: nothing
-board read 2026-12-20T11:13:48Z · smilgalvis-hash/elijah-ascent-root
+YOU: fits are due, per screen — selfcheck.criterion (21 labels, never fitted): settle a screen — its thresholds go live on your own labelled data; keep gathering — it stays on conservative defaults until 20 more labels bank (ask what a fit means)
+board read 2026-12-20T15:49:30Z · smilgalvis-hash/elijah-ascent-root
 
 ascent
-  U10  #10   ready-for-construction agent no MR                  blocked by trials/U9 #9 changes-requested
+  U10  #10   done                  agent !10 merged             
 
 foundation
   U1   #1    done                  agent !1 merged              
@@ -15,8 +15,8 @@ hero
   U6   #6    done                  agent !6 merged              
 
 trials
-  U9   #9    changes-requested     agent !9 opened              
   U7   #7    done                  agent !7 merged              
   U8   #8    done                  agent !8 merged              
+  U9   #9    done                  agent !9 merged              
 
 human-owned: none

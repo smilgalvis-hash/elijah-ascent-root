@@ -41,3 +41,8 @@
 - #8 U8: changes-requested → in-progress (rework round 2, Sir Lancelot); → agentic-review; panel round 2 PASS (F1, F3 resolved) → human-review; !8 merged on the human's standing instruction → done (row 17), rollup sealed.
 - #9 U9: minorconflict classify → code conflict; changes-requested → in-progress (Sir Gawain, rebase rework, launched as round 2 — the plan's round 1 is refused by build start); → agentic-review (!9, rebased onto !7 and !8); panel round 1 → changes-requested (row 12): F1 blocking.
 - End 2026-12-20T11:13:58Z.
+
+## Run 20261220T111400Z-a983c257 — all-streams
+- #9 U9: changes-requested → in-progress (rework round 2, Sir Gawain); → agentic-review; panel round 2 PASS (F1 resolved) → human-review; !9 merged on the human's standing instruction → done (row 17), rollup sealed.
+- #10 U10: ready-for-construction → in-progress (Sir Gareth); → agentic-review (!10); panel round 1 PASS (one reviewer, Sir Galahad, all four lenses) → human-review; !10 merged on the human's standing instruction → done (row 17), rollup sealed.
+- End 2026-12-20T15:49:30Z.
